@@ -35,4 +35,4 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ## 🌟 About Me
 
-Hi there! I'm **Ivars Getins**. I'm a Data Analyst who is trying to move to Data Engineering position.
+Hi there! I'm **Ivars Getins**. I'm a Data Analyst who is trying to move to Data Engineering position. This project was done as a learning exercise and came from "Data with Baraa"
